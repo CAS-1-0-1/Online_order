@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Order</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <form>
+      <div class="container">
+        <div class="your-details">
+          <h2>Step 1: Your details</h2>
+        </div>
+
+        <div class="box1">
+          <label for="name" class="Name">Name</label>
+          <input
+            class="name"
+            type="text"
+            id="name"
+            placeholder="first and last name"
+            autocomplete="off"
+          />
+        </div>
+        <div class="box2">
+          <label for="email" class="Email">Email</label>
+          <input
+            class="email"
+            type="email"
+            id="email"
+            placeholder="example@domain.com"
+            autocomplete="off"
+            required
+          />
+        </div>
+
+        <div class="box3">
+          <label for="phone" class="Phone">Phone</label>
+          <input
+            class="phone"
+            type="tel"
+            id="phone"
+            placeholder="+994 50 123 45 67"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="your-details">
+          <h2>Step 2: Delivery address</h2>
+        </div>
+        <div class="box4">
+          <label for="text">Address</label>
+          <textarea class="address"></textarea>
+        </div>
+
+        <div class="box5">
+          <label for="postcode">Postcode</label>
+          <input
+            type="text"
+            class="postcode"
+            id="postcode"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="box6">
+          <label for="country">Country</label>
+          <input type="text" class="country" id="country" autocomplete="off" />
+        </div>
+        <div class="your-details">
+          <h2>Step 3: Card details</h2>
+        </div>
+
+        <div class="box7">
+          <div>
+            <label for="text">Card Type</label>
+          </div>
+          <label for="Card type">VİSA</label>
+          <input
+            type="radio"
+            id="card type"
+            name="card type"
+            class="card-type"
+          />
+
+          <label for="Card type">Mastercard</label>
+          <input
+            type="radio"
+            id="card type"
+            name="card type"
+            class="card-type"
+          />
+        </div>
+
+        <div class="box8">
+          <label for="security code">Security Code</label>
+          <input
+            class="security-code"
+            type="text"
+            class="security-code"
+            id="security code"
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="box9">
+          <label for="name on card"> Name on card</label>
+          <input
+            class="name-on-card"
+            type="text"
+            class="name-on-card"
+            id="name on card"
+            autocomplete="off"
+            placeholder="Exact name as on the card"
+          />
+        </div>
+        <button type="button" class="button">BUY IT!</button>
+      </div>
+    </form>
+  </body>
+</html>

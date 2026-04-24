@@ -1,0 +1,170 @@
+.container {
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #9cbc2b;
+}
+
+.box1 {
+  width: 430px;
+  height: 35px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: 1px solid white;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  padding-left: 10px;
+  box-sizing: border-box;
+}
+
+.box2 {
+  width: 430px;
+  height: 35px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: 1px solid white;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  padding-left: 10px;
+  box-sizing: border-box;
+}
+.box3 {
+  width: 430px;
+  height: 35px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: 1px solid white;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  padding-left: 10px;
+  box-sizing: border-box;
+}
+
+.name {
+  margin-top: 6px;
+  margin-left: 120px;
+}
+.email {
+  margin: 6px;
+  margin-left: 120px;
+}
+.phone {
+  margin: 6px;
+  margin-left: 118px;
+}
+
+.box4 {
+  width: 430px;
+  height: 150px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: 1px solid white;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  padding-left: 10px;
+  box-sizing: border-box;
+}
+
+.box5 {
+  width: 430px;
+  height: 35px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: 1px solid white;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  padding-left: 10px;
+  box-sizing: border-box;
+}
+
+.box6 {
+  width: 430px;
+  height: 35px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: 1px solid white;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  padding-left: 10px;
+  box-sizing: border-box;
+}
+
+.address {
+  margin-top: 6px;
+  margin-left: 108px;
+  vertical-align: top;
+}
+
+.postcode {
+  margin-top: 6px;
+  margin-left: 102px;
+}
+
+.country {
+  margin-top: 6px;
+  margin-left: 108px;
+}
+
+.box4 label {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.box7 {
+  width: 430px;
+  height: 60px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: 1px solid white;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  padding-left: 10px;
+  box-sizing: border-box;
+}
+
+.box8 {
+  width: 430px;
+  height: 35px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: 1px solid white;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  padding-left: 10px;
+  box-sizing: border-box;
+}
+
+.box9 {
+  width: 430px;
+  height: 35px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border: 1px solid white;
+  border-radius: 5px;
+  margin-bottom: 5px;
+  padding-left: 10px;
+  box-sizing: border-box;
+}
+
+.card-type {
+  margin-top: 10px;
+  margin-left: 10px;
+}
+
+.security-code {
+  margin-top: 6px;
+  margin-left: 72px;
+}
+
+.name-on-card {
+  margin-top: 6px;
+  margin-left: 73px;
+}
+
+.box7 label {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.button {
+  display: block;
+  margin: 20px auto;
+  border: none;
+  background-color: #3b5323;
+  color: white;
+  padding: 10px 40px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+}
